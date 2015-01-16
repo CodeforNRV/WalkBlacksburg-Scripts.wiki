@@ -26,7 +26,7 @@ parameters:
 
 
 VT - who is ready for some PDF scraping?
-http://www.police.vt.edu/VTPD_v2.1/crime_logs.html
+http://www.police.vt.edu/VTPD_v2.1/crime_logs.php
 
 
 Radford University - http://www.radford.edu/content/police/home/statistics/DailyLog.html
