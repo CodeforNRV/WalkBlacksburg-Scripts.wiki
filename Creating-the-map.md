@@ -9,3 +9,7 @@ To create the road segment dataset, we have to combine three different geospatia
 So for example if a road segment had no sidewalk, if the speed limit were <= 25 it could be shown in yellow, anything above that speed limit could be red. If it had a sidewalk but no lighting, under 40mph could be green, above that yellow. And if there were both lighting and sidewalks we could just make it green.
 
 Then we have to decide whether to include crime data in that same coloring scheme, giving weighted values to each road segment to determine how safe it is, or just display crime data as an overlay (which still involves weighting different crimes).
+
+
+**Google Maps API key**
+AIzaSyBHGXXbCN6EbaMwJS3A5wf0gniggDpSEn4
