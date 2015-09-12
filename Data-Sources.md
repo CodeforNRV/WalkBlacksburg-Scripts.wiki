@@ -22,7 +22,7 @@ parameters:
 - Vandalism (VA)
 - Vehicle Break-in / Theft (VB)
 - Weapons (WE)
-- bounding box (mercator?): xmin, ymin, xmax, ymax
+- bounding box (mercator-EPSG:3395): xmin, ymin, xmax, ymax
 
 
 VT - who is ready for some PDF scraping?
